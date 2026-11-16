@@ -1,6 +1,6 @@
 {
-  "version": "1.0.18",
-  "lastUpdated": "2026-11-09",
+  "version": "1.0.19",
+  "lastUpdated": "2026-11-16",
   "schemaRules": {
     "Product": {
       "label": "제품",
@@ -2574,6 +2574,30 @@
           "name": "Claude-Agent",
           "org": "",
           "desc": "Claude-Agent is Anthropic's cloud browser agent for Claude Duet. It navigates websites and completes",
+          "importance": "medium"
+        },
+        {
+          "name": "Google-GeminiNotebook",
+          "org": "",
+          "desc": "Google-GeminiNotebook fetches individual URLs that users add as sources in Gemini Notebook so Google",
+          "importance": "high"
+        },
+        {
+          "name": "Haiku-SearchBot",
+          "org": "",
+          "desc": "Haiku-SearchBot retrieves webpages in response to user requests through Haiku's legal AI services. M",
+          "importance": "high"
+        },
+        {
+          "name": "Liner-User",
+          "org": "",
+          "desc": "Liner-User fetches web content for Liner to answer user questions with cited information. More info ",
+          "importance": "high"
+        },
+        {
+          "name": "MiniMaxAgent",
+          "org": "",
+          "desc": "MiniMaxAgent browses and uses online information to complete complex user-directed tasks in MiniMax ",
           "importance": "medium"
         }
       ],
