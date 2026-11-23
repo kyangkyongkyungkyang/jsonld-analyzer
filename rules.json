@@ -1,6 +1,6 @@
 {
-  "version": "1.0.19",
-  "lastUpdated": "2026-11-16",
+  "version": "1.0.20",
+  "lastUpdated": "2026-11-23",
   "schemaRules": {
     "Product": {
       "label": "제품",
@@ -2599,6 +2599,20 @@
           "org": "",
           "desc": "MiniMaxAgent browses and uses online information to complete complex user-directed tasks in MiniMax ",
           "importance": "medium"
+        },
+        {
+          "name": "GeneralRetrievalBot",
+          "org": "AxionOrbital Space Inc.",
+          "desc": "GeneralRetrievalBot collects public web pages for General Retrieval, a search service for AI agents.",
+          "importance": "high",
+          "label": "GeneralRetrievalBot (AxionOrbital Space Inc.)"
+        },
+        {
+          "name": "HatchFeed",
+          "org": "Meta",
+          "desc": "HatchFeed is the link-preview fetcher of Meta's Muse AI agent; https://agent.meta.ai in its user age",
+          "importance": "high",
+          "label": "HatchFeed (Meta)"
         }
       ],
       "tips": [
