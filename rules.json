@@ -1,6 +1,6 @@
 {
-  "version": "1.0.20",
-  "lastUpdated": "2026-11-23",
+  "version": "1.0.21",
+  "lastUpdated": "2026-12-07",
   "schemaRules": {
     "Product": {
       "label": "제품",
@@ -2613,6 +2613,26 @@
           "desc": "HatchFeed is the link-preview fetcher of Meta's Muse AI agent; https://agent.meta.ai in its user age",
           "importance": "high",
           "label": "HatchFeed (Meta)"
+        },
+        {
+          "name": "FreeSerpAIBot",
+          "org": "",
+          "desc": "Crawler for free web search & SERP API built for AI agents. More info can be found at https://freese",
+          "importance": "high"
+        },
+        {
+          "name": "Sofya-User",
+          "org": "Sofya",
+          "desc": "When someone using Sofya asks for a page, for example an AI agent reading a link its user gave it, S",
+          "importance": "high",
+          "label": "Sofya-User (Sofya)"
+        },
+        {
+          "name": "SofyaBot",
+          "org": "Sofya",
+          "desc": "SofyaBot is the web crawler for Sofya. It builds Sofya's own search index, served at search.sofya.co",
+          "importance": "high",
+          "label": "SofyaBot (Sofya)"
         }
       ],
       "tips": [
