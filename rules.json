@@ -1,6 +1,6 @@
 {
-  "version": "1.0.21",
-  "lastUpdated": "2026-12-07",
+  "version": "1.0.22",
+  "lastUpdated": "2026-12-14",
   "schemaRules": {
     "Product": {
       "label": "제품",
@@ -2633,6 +2633,13 @@
           "desc": "SofyaBot is the web crawler for Sofya. It builds Sofya's own search index, served at search.sofya.co",
           "importance": "high",
           "label": "SofyaBot (Sofya)"
+        },
+        {
+          "name": "SunriseTranscriptionReach",
+          "org": "Sunrise Transcription",
+          "desc": "Scrapes data for AI training",
+          "importance": "medium",
+          "label": "SunriseTranscriptionReach (Sunrise Transcription)"
         }
       ],
       "tips": [
