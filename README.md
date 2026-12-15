@@ -2,8 +2,6 @@
 
 Google Rich Results + GEO(Generative Engine Optimization) 분석 Chrome 확장 프로그램
 
-[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/geo-analyzer/pikobfabafpnghdneenpgogijcbipkfb) ![version](https://img.shields.io/badge/version-1.0.0-blue?style=flat-square) ![license](https://img.shields.io/badge/license-MIT-00f0ff?style=flat-square) ![manifest](https://img.shields.io/badge/Manifest-V3-green?style=flat-square)
-
 > **[Chrome 웹스토어에서 설치하기 →](https://chromewebstore.google.com/detail/geo-analyzer/pikobfabafpnghdneenpgogijcbipkfb)**
 
 ## Features
